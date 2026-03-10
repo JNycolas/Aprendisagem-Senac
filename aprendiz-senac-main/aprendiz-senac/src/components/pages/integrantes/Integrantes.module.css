@@ -1,0 +1,40 @@
+.integrantes_container {
+  height: 100%;
+  padding: 0.8rem 0 6rem 0;
+}
+.integrantes_container .integrantes_content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  gap: 3rem;
+}
+.integrantes_container .integrantes_content hr {
+  border: none;
+  height: 1px;
+  width: 90%;
+  background-color: rgb(140, 140, 140);
+}
+.integrantes_container .integrantes_content .dev_project img {
+  border-radius: 100%;
+  height: 15rem;
+}
+.integrantes_container .integrantes_content .dev_project h2 {
+  letter-spacing: 1px;
+  color: #2c3e50;
+  font-size: 1.5rem;
+}
+.integrantes_container .integrantes_content .dev_project p {
+  letter-spacing: 1px;
+}
+.integrantes_container .integrantes_content .integrantes_title {
+  letter-spacing: 2px;
+  color: #2c3e50;
+  font-size: 2.5rem;
+}
+.integrantes_container .integrantes_content .integrantes_list {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}/*# sourceMappingURL=Integrantes.module.css.map */
