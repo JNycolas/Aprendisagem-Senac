@@ -17,7 +17,7 @@ function Navbar() {
                         Integrantes
                     </Link>
                     <Link to='/podcasts'>
-                        Podcasts
+                        Aulas
                     </Link>
                 </ul>
             </div>

@@ -1,5 +1,5 @@
 .nav_container {
-  background-color: white;
+  background-color: rgb(248, 153, 29);
   width: 100%;
 }
 .nav_container .nav_content {
@@ -18,12 +18,12 @@
 }
 .nav_container .nav_content .list_nav a {
   padding: 0.2rem;
-  color: rgb(248, 153, 29);
+  color:white;
   font-size: 1.1rem;
   font-weight: 600;
   transition: 0.3s ease-in-out;
   border-bottom: 2.5px solid transparent;
 }
 .nav_container .nav_content .list_nav a:hover {
-  border-bottom: 2.5px solid rgb(0, 51, 102);
+  border-bottom: 2.5px solid rgb(255, 255, 255);
 }/*# sourceMappingURL=Navbar.module.css.map */

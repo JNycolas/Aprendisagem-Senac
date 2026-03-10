@@ -42,7 +42,7 @@ function Integrantes() {
                 <hr />
 
                 <ul className={styles.integrantes_list}>
-                    <Block func='Atuação' nome='Fernanda Azevedo' foto={Fernanda} />
+                    <Block func='Professora' nome='Fernanda Azevedo' foto={Fernanda} />
                     <Block func='Lideres de equipe' nome='Emilly de Sousa' foto={Emilly} />
                     <Block func='Lideres de equipe' nome='João Nycolas' foto={Nycolas} />
                     <Block func='Lideres de equipe' nome='Nicole Evelyn' foto={Nicole} />
